@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T11:13:06.562755+00:00",
-  "generated_at_epoch_ms": 1796987586562,
+  "generated_at_utc": "2026-12-12T04:22:16.221958+00:00",
+  "generated_at_epoch_ms": 1797049336221,
   "active_days": 14,
   "min_value": 500000.0,
   "source": {
@@ -13,9 +13,13 @@
   },
   "failed_states": [],
   "failed_fills": [
-    "0xbf732ea04197942783e34730ed6e0f6099575d58",
-    "0xcc76b68ad97dc2516bdbb27d0e04c363037a28a4",
-    "0xd6e1a6f7bb47aca69aaa511210227d40926ff256"
+    "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
+    "0xd6e1a6f7bb47aca69aaa511210227d40926ff256",
+    "0xf29c6bc1147a841519b382459a6d7a373c6b9971",
+    "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
+    "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+    "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+    "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070"
   ],
   "files": [
     "active_all.json",
