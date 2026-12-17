@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T23:06:18.413093+00:00",
-  "generated_at_epoch_ms": 1797462378413,
+  "generated_at_utc": "2026-12-17T03:17:09.123095+00:00",
+  "generated_at_epoch_ms": 1797477429123,
   "active_days": 14,
   "min_value": 500000.0,
   "source": {
@@ -12,15 +12,7 @@
     "reason": "Computed from portfolio accountValueHistory/pnlHistory deltas divided by start account value."
   },
   "failed_states": [],
-  "failed_fills": [
-    "0xb1ec7febea4f841d525785955b7fe0e812d6e86a",
-    "0xf29c6bc1147a841519b382459a6d7a373c6b9971",
-    "0x8fb661545816bcb561f280c4501591643c454667",
-    "0xe86b057f5eb764c9738d6b0d38170befd0723664",
-    "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
-    "0x58b27998b4ff896949d5f57466b259e50ee211f3",
-    "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4"
-  ],
+  "failed_fills": [],
   "files": [
     "active_all.json",
     "active_risk.json",
